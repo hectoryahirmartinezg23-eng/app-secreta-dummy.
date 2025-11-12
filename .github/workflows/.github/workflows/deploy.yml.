@@ -1,0 +1,12 @@
+name: Desplegar en Netlify
+on:
+push:
+branches: [ main ]
+jobs:
+deploy:
+runs-on: ubuntu-latest
+steps:
+- uses: actions/checkout@v2
+- name: Desplegar en Netlify
+run: |
+echo "🎉 ¡Desplegando en Netlify automáticamente!"
